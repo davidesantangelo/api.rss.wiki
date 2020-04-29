@@ -1,5 +1,3 @@
-## Search
-
 #### SEARCH ENTRIES ( NO TOKEN NEEDED )
 
 ``` ruby
