@@ -15,8 +15,8 @@ annotations | The field of enrichment provided by Dandelion API.
 sentiment | The sentiment of the entry 'negative/neutral/positive'.
 published_at | The published datetime of the entry.
 enriched_at | The datetime of the entry's enrichment.
-created_at | The create datetime of the entry.
-updated_at | The update datetime of the entry.
+created_at | The create row DateTime.
+updated_at | The update row DateTime.
 
 #### INDEX ENTRIES
     
