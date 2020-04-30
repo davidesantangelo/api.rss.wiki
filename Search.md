@@ -1,4 +1,4 @@
-FeediRSS uses ElasticSearch as an indexing engine. Entry's search is free of the authentication constraint. The search returns a list of serialized (Entry)[https://github.com/davidesantangelo/feedirss-api/wiki/Entry] objects.
+FeediRSS uses ElasticSearch as an indexing engine. Entry's search is free of the authentication constraint. The search returns a list of serialized [Entry](https://github.com/davidesantangelo/feedirss-api/wiki/Entry) objects.
 
 #### SEARCH ENTRIES ( NO TOKEN NEEDED )
 
