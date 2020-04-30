@@ -5,7 +5,7 @@ All entries have some of the following properties, with required properties in b
 Field | Description
 ------|------------
 **id** | The entry's unique UUID.
-feed_id | The FK with the parent table.
+feed_id | The FK with the parent feed table.
 **title** | The title of the entry.
 body | The content of the entry.
 **url** | The URL of the entry.
