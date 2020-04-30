@@ -4,11 +4,11 @@ All entries have some of the following properties, with required properties in b
 
 Field | Description
 ------|------------
-**id** | The entry's unique id.
+**id** | The entry's unique UUID.
 feed_id | The FK with the parent table.
-title | The title of the entry.
+**title** | The title of the entry.
 body | The content of the entry.
-url | The URL of the entry.
+**url** | The URL of the entry.
 external_id | The RSS external ID of the entry.
 categories | The list of categories.
 annotations | The field of enrichment provided by Dandelion API.
