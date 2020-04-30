@@ -65,6 +65,8 @@ RestClient.get "https://api.feedirss.com/feeds/{id}", { Authorization: "Token #{
 ```
 
 #### CREATE FEED
+
+**ATTENTION!!** only permanent TOKEN can create new feeds.
     
     # POST /feeds
     
