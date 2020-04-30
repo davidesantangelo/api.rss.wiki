@@ -11,8 +11,8 @@ description | The description of the feed.
 categories | the categories of the feed.
 rank | the rank of the feed provided by OpenRank.
 status | the status of the feed 'enabled/disabled'.
-created_at | the create datetime of the feed.
-updated_at | the update datetime of the feed.
+created_at | The create row DateTime.
+updated_at | The update row DateTime.
 entries_count | the number of entries.
 language | the language of the feed.
 last_import_at | the datetime of last import.
