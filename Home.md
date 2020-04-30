@@ -11,7 +11,7 @@ FeediRSS simplifies how you handle RSS, Atom, or JSON feeds. You can add and kee
 
 All API access is over HTTPS, and accessed from https://api.feedirss.com. All data is sent and received as JSON.
 
-``` ruby
+``` console
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
