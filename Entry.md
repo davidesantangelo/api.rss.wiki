@@ -1,5 +1,3 @@
-## Overview
-
 Entries are the elements of an RSS feed, such as blog entries, news headlines, or episodes of audio and video series.
 
 All entries have some of the following properties, with required properties in bold:
