@@ -1,5 +1,7 @@
 RSS is a type of web feed that allows users and applications to access updates to online content in a standardized, computer-readable format — RSS Wiki.
 
+** Feeds can be created only with a PERMANENT TOKEN**
+
 All feeds have some of the following properties, with required properties in bold:
 
 Field | Description
@@ -65,9 +67,6 @@ RestClient.get "https://api.feedirss.com/feeds/{id}", { Authorization: "Token #{
 ```
 
 #### CREATE FEED
-
-**ATTENTION!!** only permanent TOKEN can create new feeds.
-    
     # POST /feeds
     
 ``` ruby
