@@ -5,7 +5,13 @@ All logs have some of the following properties, with required properties in bold
 Field | Description
 ------|------------
 **id** | The item's unique UUID.
-
+**feed_id** | The FK with the parent feed table.
+start_import_at | The moment when the import starts.
+end_import_at | The moment when the import ends.
+entries_count | The number of entries fetched.
+metadata | This is an accessory field.
+created_at | The create row DateTime.
+updated_at | The update row DateTime.
 
 #### INDEX LOGS
 
