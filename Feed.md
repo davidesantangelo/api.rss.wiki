@@ -1,5 +1,3 @@
-## Overview
-
 RSS is a type of web feed that allows users and applications to access updates to online content in a standardized, computer-readable format — RSS Wiki.
 
 All feeds have some of the following properties, with required properties in bold:
