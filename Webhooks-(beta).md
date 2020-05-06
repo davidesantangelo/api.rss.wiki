@@ -8,6 +8,11 @@ When configuring a webhook, you can choose which events you would like to receiv
 
 Each event corresponds to a certain set of actions that can happen. For example, if you subscribe to the entry_created event you'll receive detailed payloads every time an entry is created.
 
+#### Example
+
+https://webhook.site/#!/b383a473-6f93-4ab1-8e72-80826ae42aa1/703007cf-3adf-40f1-8e9c-9da6cbd81ea3/1
+
+
 #### CREATE WEBHOOK
 
     # POST /:feed_id/webhooks
