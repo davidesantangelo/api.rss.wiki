@@ -74,7 +74,7 @@ payload = { url: "http://www.repubblica.it/rss/homepage/rss2.0.xml" }.to_json
 
 headers = { Authorization: "Token #{TOKEN}", content_type: :json, accept: :json }
 
-RestClient.post("https://api.feedirss.come/feeds", payload, headers)
+RestClient.post("https://api.feedirss.com/feeds", payload, headers)
 ```
 
 #### POPULAR FEEDS
