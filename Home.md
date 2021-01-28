@@ -1,7 +1,7 @@
 
 ## Overview
 
-Welcome to the FeediRSS Wiki where you'll find lots of additional information about FeediRSS and answers to the most frequently asked questions.
+Welcome to the API.RSS Wiki where you'll find lots of additional information about API.RSS and answers to the most frequently asked questions.
 
 FeediRSS turns feed data into a fantastic API.
 
