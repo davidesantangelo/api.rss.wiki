@@ -9,7 +9,7 @@ FeediRSS simplifies how you handle RSS, Atom, or JSON feeds. You can add and kee
 
 ## Schema
 
-All API access is over HTTPS, and accessed from https://api.feedirss.com. All data is sent and received as JSON.
+All API access is over HTTPS, and accessed from https://<domain>. All data is sent and received as JSON.
 
 ``` console
 Content-Type: application/json; charset=utf-8
