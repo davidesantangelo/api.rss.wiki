@@ -3,11 +3,11 @@ FeediRSS uses ElasticSearch as an indexing engine. Entry's search is free of the
 #### SEARCH ENTRIES ( NO TOKEN NEEDED )
 
 ``` ruby
-RestClient.get "https://api.feedirss.com/search/entries?q={query}", { }
+RestClient.get "https://<domain>/search/entries?q={query}", { }
 ```
 
 #### SEARCH FEEDS
 
 ``` ruby
-RestClient.get "https://api.feedirss.com/search/feeds?q={query}", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<domain>/search/feeds?q={query}", { Authorization: "Token #{TOKEN}" }
 ```
