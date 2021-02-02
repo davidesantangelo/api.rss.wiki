@@ -5,7 +5,7 @@ API.RSS API uses OAuth 2.0 token for user authorization and API authentication. 
     # POST /tokens
     
 ``` ruby
-RestClient.post "https://api.feedirss.com/tokens", {}
+RestClient.post "https://<domain>/tokens", {}
 ```
 
 #### REFRESH TOKEN
@@ -13,7 +13,7 @@ RestClient.post "https://api.feedirss.com/tokens", {}
     # POST /tokens/refresh
     
 ``` ruby
-RestClient.post "https://api.feedirss.com/tokens/refresh", {}, { Authorization: "Token #{TOKEN}" }
+RestClient.post "https://<domain>/tokens/refresh", {}, { Authorization: "Token #{TOKEN}" }
 ```
 
 #### CURRENT TOKEN
@@ -21,7 +21,7 @@ RestClient.post "https://api.feedirss.com/tokens/refresh", {}, { Authorization: 
     # GET /tokens/current
     
 ``` ruby
-RestClient.get "https://api.feedirss.com/tokens/current", { Authorization: "Token #{TOKEN}" }
+RestClient.get "https://<domain>/tokens/current", { Authorization: "Token #{TOKEN}" }
 ```
 
 #### RESPONSE ( get, refresh and current )
