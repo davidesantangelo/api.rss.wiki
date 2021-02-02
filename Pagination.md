@@ -2,6 +2,6 @@ Requests that return multiple items will be paginated to 20 items by default. Yo
 
 ```
 Per-Page: 20
-Link: <https://api.feedirss.com/search/entries?q=<q>&page=1>; rel="first", <https://api.feedirss.com/search/entries?q=<q>&page=2>; rel="next", <https://api.feedirss.com/search/entries?q=<q>&page=24>; rel="last"
+Link: <https://<domain>/search/entries?q=<q>&page=1>; rel="first", <https://<domain>/search/entries?q=<q>&page=2>; rel="next", <https://<domain>/search/entries?q=<q>&page=24>; rel="last"
 Total: 464
 ```
